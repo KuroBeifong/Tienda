@@ -1,0 +1,6 @@
+@Tienda.Backend_HostAddress = http://localhost:5268
+
+GET {{Tienda.Backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

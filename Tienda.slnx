@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Tienda.AccesData/Tienda.AccesData.csproj" Id="efdd3e59-a105-42a5-a227-309baaa7cf03" />
+  <Project Path="Tienda.Backend/Tienda.Backend.csproj" Id="6a27276f-f304-4797-90b4-20efc25739ca" />
+  <Project Path="Tienda.Frontend/Tienda.Frontend.csproj" Id="7e15c3f5-5d53-451e-99ae-45e8a39b9ee7" />
+  <Project Path="Tienda.Shared/Tienda.Shared.csproj" Id="6ad664d4-2cb4-4aa3-8d84-3f39479a73d6" />
+</Solution>
