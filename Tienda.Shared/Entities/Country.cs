@@ -10,4 +10,5 @@ public class Country
     [MaxLength(100)]
     public string Name { get; set; } = null!;
     //public string? Name { get; set; }Al poner el ? indico que ese campo puede ser nulo
+    public bool Active { get; set; }
 }
